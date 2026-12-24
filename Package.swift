@@ -18,18 +18,18 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "algokit_transactFFI",
-      url: "https://github.com/algorandecosystem/algokit-core-swift/releases/download/v1.0.0-alpha.85/algokit_transact.xcframework.zip",
-      checksum: "e7066f3a3672f06bf6c9aa7fe7ac2b1d7c26b704f0125541a17d8ca2a9734e73"
+      url: "https://github.com/algorandecosystem/algokit-core-swift/releases/download/v1.0.0-alpha.86/algokit_transact.xcframework.zip",
+      checksum: "82b9cbfa1df25571b9a60248afc0453a2eec3b58c7e48255608efec5466055b8"
     ),
     .binaryTarget(
       name: "algokit_cryptoFFI",
-      url: "https://github.com/algorandecosystem/algokit-core-swift/releases/download/v1.0.0-alpha.85/algokit_crypto.xcframework.zip",
-      checksum: "905ff2d65087199e23f14e29d1d18e323f13b707093fcf9ff7c5fcb65df080f4"
+      url: "https://github.com/algorandecosystem/algokit-core-swift/releases/download/v1.0.0-alpha.86/algokit_crypto.xcframework.zip",
+      checksum: "f64e5764356c0a72fac0fd9e4cbe824baf3588a6d895702d6b0b6c4bcfa3f67e"
     ),
     .binaryTarget(
       name: "algokit_composerFFI",
-      url: "https://github.com/algorandecosystem/algokit-core-swift/releases/download/v1.0.0-alpha.85/algokit_composer.xcframework.zip",
-      checksum: "139b9e57b89392c141560f0d21d3bfc2163d1b153f8010ad61cbd4bcf5bb540e"
+      url: "https://github.com/algorandecosystem/algokit-core-swift/releases/download/v1.0.0-alpha.86/algokit_composer.xcframework.zip",
+      checksum: "b6d67cdf5fba9d39db6d80191f868884b4b13b45a44b6e690824565db2380a69"
     ),
 
     .target(
